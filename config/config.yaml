@@ -1,0 +1,72 @@
+# Enhanced Online Proctoring System Configuration
+
+# Video settings
+video:
+  source: 0  # Webcam index (0 for default webcam)
+  recording_path: "recordings"
+  resolution: [1280, 720]  # [width, height]
+  fps: 30
+
+# Screen recording settings
+screen:
+  recording: true
+  output_dir: "recordings"
+  format: "mp4"
+  monitor_index: 0
+  fps: 30
+
+# Detection settings
+detection:
+  audio_monitoring:
+    sample_rate: 16000
+    energy_threshold: 0.02
+    zcr_threshold: 0.1
+    whisper_enabled: false
+    whisper_model: "base"
+  face:
+    enabled: true
+    detection_interval: 5
+    min_confidence: 0.8
+  eyes:
+    enabled: true
+    gaze_threshold: 15
+  mouth:
+    enabled: true
+    movement_threshold: 10
+  objects:
+    enabled: true
+    detection_interval: 10
+    min_confidence: 0.5
+    max_fps: 5
+  multi_face:
+    enabled: true
+    alert_threshold: 3
+
+# Recording settings
+recording:
+  webcam_output: "recordings/webcam.mp4"
+  screen_output: "recordings/screen.mp4"
+
+# Alert settings
+alerts:
+  enabled: true
+  sound_enabled: true
+  voice_enabled: true
+  cooldown_seconds: 2
+
+# Logging settings
+logging:
+  log_file: "logs/alerts.log"
+  log_path: "logs"
+  log_level: "INFO"
+  alert_cooldown: 2
+
+# Report settings
+reports:
+  output_dir: "reports"
+  format: "html"
+
+# Violation capture settings
+violations:
+  capture_screenshot: true
+  screenshot_dir: "reports/violations"

@@ -1,0 +1,83 @@
+2025-11-02 23:25:14 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-02 23:31:57 - VOICE_DETECTED: Voice activity detected
+2025-11-02 23:32:20 - VOICE_DETECTED: Voice activity detected
+2025-11-02 23:32:48 - FACE_DISAPPEARED: Face disappeared for more than 5 seconds
+2025-11-02 23:32:59 - FACE_DISAPPEARED: Face disappeared for more than 5 seconds
+2025-11-02 23:32:59 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-02 23:32:59 - FACE_REAPPEARED: Face reappeared after 6.4 seconds
+2025-11-03 22:40:29 - FACE DISAPPEARED: Alert triggered: Face Disappeared
+2025-11-03 22:40:47 - MOBILE DETECTED: Alert triggered: Mobile Detected
+2025-11-03 22:40:47 - LOOK STRAIGHT: Alert triggered: Look Straight
+2025-11-05 12:02:07 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 12:03:23 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 12:03:35 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 12:03:43 - MOUTH_MOVEMENT: Excessive mouth movement detected (possible talking)
+2025-11-05 12:09:16 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 12:09:19 - FORBIDDEN_OBJECT: Detected cell phone with confidence 0.72
+2025-11-05 12:09:36 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 12:28:17 - MOUTH_MOVEMENT: Excessive mouth movement detected (possible talking)
+2025-11-05 12:28:26 - FACE_DISAPPEARED: Face disappeared for more than 5 seconds
+2025-11-05 12:28:35 - FACE_REAPPEARED: Face reappeared after 13.8 seconds
+2025-11-05 12:28:41 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 13:52:21 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 15:08:21 - MOUTH_MOVEMENT: Excessive mouth movement detected (possible talking)
+2025-11-05 15:08:24 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 15:08:34 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 15:08:45 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 15:08:55 - FORBIDDEN_OBJECT: Detected cell phone with confidence 0.38
+2025-11-05 15:56:41 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 15:56:43 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 15:57:05 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 15:57:20 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 15:57:22 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 15:57:32 - MULTIPLE_FACES: Detected 2 faces for 25 frames
+2025-11-05 15:57:34 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 15:57:40 - MOUTH_MOVEMENT: Excessive mouth movement detected (possible talking)
+2025-11-05 15:57:43 - MULTIPLE_FACES: Detected 2 faces for 22 frames
+2025-11-05 15:57:50 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 15:57:53 - MULTIPLE_FACES: Detected 2 faces for 60 frames
+2025-11-05 15:58:03 - MULTIPLE_FACES: Detected 2 faces for 97 frames
+2025-11-05 15:58:13 - MULTIPLE_FACES: Detected 2 faces for 136 frames
+2025-11-05 15:58:22 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 15:58:23 - MULTIPLE_FACES: Detected 2 faces for 173 frames
+2025-11-05 15:58:33 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 15:58:35 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 15:58:45 - FACE_DISAPPEARED: Face disappeared for more than 5 seconds
+2025-11-05 15:58:47 - FACE_REAPPEARED: Face reappeared after 7.0 seconds
+2025-11-05 15:58:50 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 15:58:51 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 15:59:00 - MULTIPLE_FACES: Detected 2 faces for 11 frames
+2025-11-05 15:59:07 - FORBIDDEN_OBJECT: Detected cell phone with confidence 0.37
+2025-11-05 15:59:46 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 15:59:55 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 16:00:09 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 16:00:17 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 16:00:36 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 16:00:47 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 16:00:47 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 16:00:59 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 16:01:07 - FORBIDDEN_OBJECT: Detected cell phone with confidence 0.48
+2025-11-05 16:01:11 - EYE_MOVEMENT: Excessive eye movement detected
+2025-11-05 16:01:13 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2025-11-05 16:01:26 - MULTIPLE_FACES: Detected 2 faces for 5 frames
+2026-02-26 09:46:25 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:27 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:29 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:31 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:34 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:36 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:38 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:40 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:42 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:44 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:46 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:47 - FACE_DISAPPEARED: Face disappeared for more than 5 seconds
+2026-02-26 09:46:48 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:50 - FACE_REAPPEARED: Face reappeared after 7.5 seconds
+2026-02-26 09:46:50 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:52 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:46:54 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:51:22 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:51:24 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:54:50 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'
+2026-02-26 09:54:52 - EYE_TRACKING_ERROR: Error in eye tracking: 'numpy.ndarray' object has no attribute '_image_ptr'

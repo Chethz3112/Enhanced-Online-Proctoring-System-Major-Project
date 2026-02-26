@@ -1,0 +1,1976 @@
+[
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233231_081044",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.17166077376467273,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:30"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233231_375443",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.18755768191711422,
+        "mouth_moving": true,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:31"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233231_593932",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.20903695669430994,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:31"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233231_804592",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.19099279871513544,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:31"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233233_274896",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.1938040536708172,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:31"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233234_139529",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.2305414442119596,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:33"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "GAZE_AWAY",
+    "timestamp": "20251102_233234_359326",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "right",
+        "eye_ratio": 0.24827062883322895,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:34"
+      },
+      "gaze_direction": "right",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233235_145794",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.24827062883322895,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:34"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233235_947310",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.08553246684130832,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:35"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233236_780340",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.2337968346817389,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:35"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "GAZE_AWAY",
+    "timestamp": "20251102_233236_998053",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "center",
+        "eye_ratio": 0.2337968346817389,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:36"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233238_151503",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.23743232995216312,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:37"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233239_951689",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.19527271562830142,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:38"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233241_230323",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.1926647367665495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:39"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233242_105384",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.1607796255451408,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:41"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233243_166413",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.2180310994347471,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:42"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233243_984231",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.21997502620992526,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:43"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233244_757011",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.19598374622160736,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:44"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233248_644133",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:44"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233248_881579",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:48"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233249_087897",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:48"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233249_209613",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:49"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233249_416959",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:49"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233249_498642",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:49"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233249_677881",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:49"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233249_760741",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:49"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233249_889331",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:49"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233249_985095",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:49"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233250_160861",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:50"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233250_371357",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:50"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233250_450862",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:50"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233250_594594",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:50"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233250_683472",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:50"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233250_823320",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:50"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233250_966656",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:50"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233251_119068",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:51"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233251_208022",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:51"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233251_335320",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:51"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233251_438771",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.1897285946469495,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:51"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233252_310506",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.2354117106722845,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:51"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233253_079773",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:52"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "GAZE_AWAY",
+    "timestamp": "20251102_233253_224816",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:53"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "GAZE_AWAY",
+    "timestamp": "20251102_233253_333207",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:53"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "GAZE_AWAY",
+    "timestamp": "20251102_233253_475479",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:53"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233253_678687",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:53"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233253_773979",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:53"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233253_925353",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:53"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233254_016319",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:53"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233254_176322",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:54"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233254_317001",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:54"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233254_458820",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:54"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233254_553558",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:54"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233254_695464",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:54"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233254_783751",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:54"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233255_004834",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:54"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233255_126852",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:55"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233255_289386",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:55"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233255_401174",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:55"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233255_554733",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:55"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233255_772576",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:55"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233255_877184",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:55"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233256_025447",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:55"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233256_121671",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:56"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233256_256361",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:56"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233256_400986",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:56"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233256_548389",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:56"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233256_646133",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:56"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233256_783988",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:56"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233256_887944",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:56"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233257_079087",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:56"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233257_176817",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:57"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233257_322762",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:57"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233257_424938",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:57"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233257_563606",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:57"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233257_706807",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:57"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233257_854491",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:57"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233257_953780",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:57"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233258_100085",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:57"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233258_208359",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:58"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233258_406167",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:58"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233258_508020",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:58"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233258_655883",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:58"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233258_759306",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:58"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233258_903087",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:58"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233259_133901",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:58"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233259_246872",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.13835581035159264,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:59"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233259_432255",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "left",
+        "eye_ratio": 0.11967026582741108,
+        "mouth_moving": true,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:59"
+      },
+      "gaze_direction": "left",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233259_575971",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "left",
+        "eye_ratio": 0.11967026582741108,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:59"
+      },
+      "gaze_direction": "left",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20251102_233259_800965",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": false,
+        "gaze_direction": "center",
+        "eye_ratio": 0.22693103877734516,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Forward",
+        "emotion": "Neutral",
+        "timestamp": "2025-11-02 23:32:59"
+      },
+      "gaze_direction": "center",
+      "head_pose": "Forward",
+      "emotion": "Neutral"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233300_615053",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.22693103877734516,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:32:59"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233301_589922",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.2152071940650017,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:33:00"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233302_408615",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.18337113430105337,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:33:01"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233303_233466",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.18308567659432504,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:33:02"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  },
+  {
+    "type": "HEAD_TURNED",
+    "timestamp": "20251102_233304_048316",
+    "metadata": {
+      "duration": "5+ seconds",
+      "frame": {
+        "face_present": true,
+        "gaze_direction": "Center",
+        "eye_ratio": 0.1498500334346974,
+        "mouth_moving": false,
+        "multiple_faces": false,
+        "objects_detected": false,
+        "head_pose": "Looking Down",
+        "emotion": "Unknown",
+        "timestamp": "2025-11-02 23:33:03"
+      },
+      "gaze_direction": "Center",
+      "head_pose": "Looking Down",
+      "emotion": "Unknown"
+    }
+  }
+]
